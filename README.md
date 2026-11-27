@@ -1,3 +1,11 @@
+> **%100 Türkçe Millennium**
+>
+> Bu fork, Millennium arayüzünün tamamını Türkçeye çevirir ve kaynakta sabit yazılmış metinleri de çeviri anahtarlarına taşır.
+> Derlemek için CMake kullanın. Windows'ta `cmake --preset windows-release`, ardından `cmake --build build`. `windows-release` derlemesi çıktıyı `build/` klasörüne üretir; doğrudan Steam klasörüne derlemek için `-DMILLENNIUM_BUILD_TO_STEAM_PATH=ON` bayrağını ekleyebilirsiniz.
+> Linux'ta `cmake --preset linux-release` ve `cmake --build build`. Adımlar [BUILDING.md](.github/docs/BUILDING.md) dosyasında.
+> Upstream pull request'ler birleştirildiğinde bu çeviri ve arayüz düzeltmeleri resmi sürüme girer.
+> Aşağıdaki İngilizce bölüm projenin kendi belgesidir.
+
 # Millennium
 
 [Home Page](https://steambrew.app/) • [Discord](https://steambrew.app/discord) • [Documentation](https://docs.steambrew.app/)
